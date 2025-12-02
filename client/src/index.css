@@ -43,9 +43,13 @@
   --chart-3: 271 91% 35%;
   --chart-4: 43 96% 42%;
   --chart-5: 27 87% 35%;
-  --font-sans: Open Sans, sans-serif;
+  --font-sans: 'Inter', 'IBM Plex Sans', sans-serif;
   --font-serif: Georgia, serif;
-  --font-mono: Menlo, monospace;
+  --font-mono: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  --positive: 142 76% 36%;
+  --positive-foreground: 0 0% 98%;
+  --negative: 0 84% 42%;
+  --negative-foreground: 0 0% 98%;
   --radius: .5rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
@@ -127,6 +131,10 @@
   --chart-3: 271 91% 68%;
   --chart-4: 43 96% 68%;
   --chart-5: 27 87% 65%;
+  --positive: 142 76% 45%;
+  --positive-foreground: 0 0% 98%;
+  --negative: 0 84% 50%;
+  --negative-foreground: 0 0% 98%;
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
